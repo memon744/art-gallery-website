@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">Art Gallery</h1>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <!-- Hero image ko responsive banane ke liye <picture> element ka istemal -->
+        <picture class="hero-background-picture">
+            <source media="(max-width: 768px)" srcset="images/background.jpg">
+            <source media="(min-width: 769px)" srcset="images/background.jpg">
+            <img src="images/background.jpg" alt="Beautiful Art Background">
+        </picture>
+        <div class="container hero-content">
+            <h2>Welcome to Our Art Gallery</h2>
+            <p>Discover breathtaking art from around the world.</p>
+            <a href="#gallery" class="btn">View Gallery</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Our gallery is dedicated to showcasing unique and inspiring works of art. We believe in the power of art to transform and connect people.</p>
+            <p>Established in 2026, we have proudly featured emerging and established artists, fostering a vibrant community of art lovers.</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2>Our Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/ab.jpg" alt="Art Piece 1">
+                    <h3>Abstract Beauty</h3>
+                    <p>Artist: Jane Doe</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cs.jpg" alt="Art Piece 2">
+                    <h3>Cityscape Dusk</h3>
+                    <p>Artist: John Smith</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/nm.jpg" alt="Art Piece 3">
+                    <h3>Nature's Embrace</h3>
+                    <p>Artist: Emily White</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/mp.jpg" alt="Art Piece 4">
+                    <h3>Modern Portrait</h3>
+                    <p>Artist: Michael Brown</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/Still Life Classic.jpg" alt="Art Piece 5">
+                    <h3>Still Life Classic</h3>
+                    <p>Artist: Sarah Green</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/os.jpg" alt="Art Piece 6">
+                    <h3>Ocean Serenity</h3>
+                    <p>Artist: David Blue</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Have a question or want to showcase your art? Reach out to us!</p>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Art Gallery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
